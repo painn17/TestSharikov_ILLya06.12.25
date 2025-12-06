@@ -1,0 +1,188 @@
+/* === GLOBAL === */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+}
+
+.page {
+  padding: 30px 0;
+}
+
+/* === COURSES BLOCK === */
+.courses {
+  margin-top: 20px;
+}
+.courses__wrapper {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  text-align: center;
+}
+.courses__subtitle {
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #1e212c;
+  margin-top: 40px;
+}
+.courses__title {
+  font-size: 46px;
+  color: #1e212c;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+/* === FILTERS === */
+.filters {
+  margin-top: 30px;
+}
+.filters .filters__btn {
+  position: relative;
+}
+.filters .filters__count {
+  font-size: 10px;
+  font-weight: 500;
+  margin-left: 4px;
+  vertical-align: super;
+  color: inherit;
+}
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.filters__categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.filters__btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 0px;
+  color: #9a9ca5;
+  font-weight: 700;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.filters__btn.filters__btn_active {
+  border-color: #ff4d4f;
+  border: 1px solid;
+  color: #ff4d4f;
+}
+.filters__btn:hover {
+  background: #eee;
+}
+.filters__search {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 15px 0 15px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+.filters__input {
+  width: 260px;
+  padding: 10px 14px;
+  border: none;
+  font-size: 14px;
+}
+.filters__input:focus {
+  outline: none;
+}
+
+/* === CARDS === */
+.cards {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.card__img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.card__body {
+  padding: 16px;
+  text-align: left;
+}
+.card__tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #f39c12;
+  color: #fff;
+  font-size: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.card__tag_Marketing {
+  background: #03cea4;
+}
+.card__tag_Management {
+  background: #5a87fc;
+}
+.card__tag_hr {
+  background: #f89828;
+}
+.card__tag_Design {
+  background: #f52f6e;
+}
+.card__tag_Development {
+  background: #7772f1;
+}
+.card__title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+.card__info {
+  font-size: 13px;
+  color: #777;
+  display: flex;
+  gap: 4px;
+}
+.card__price {
+  font-weight: 600;
+  color: #ff4d4f;
+}
+
+/* === LOAD MORE === */
+.loadmore {
+  margin: 40px auto 60px;
+  padding: 12px 24px;
+  font-size: 14px;
+  background: #ffffff;
+  gap: 16px;
+  border: none;
+  cursor: pointer;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+.loadmore:hover {
+  background: #eee;
+}
+
+/*# sourceMappingURL=main.css.map */
